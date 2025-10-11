@@ -1,0 +1,16 @@
+# Product Backlog
+El listado de tareas y el diseño de la interfaz esta en el detalle de cada Historia de usuario
+
+
+| Id | Nombre | Resumen | Persona Asignada | Puntos HU |
+|----|--------|---------|------------------|--------|
+| [HU01](./HU01.md) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Nicolas Javier Jaramillo Cely | |
+| [HU02](./HU02.md) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | Nicolas Javier Jaramillo Cely | |
+| [HU03](./HU03.md) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | Juan Camilo Hernández Saavedra | |
+| [HU04](./HU04.md) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él | Juan Camilo Hernández Saavedra | |
+| [HU05](./HU05.md) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Julian Rodriguez | |
+| [HU06](./HU06.md) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Julian Rodriguez | |
+| [HU07](./HU07.md) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | Juan Pablo Hidalgo | |
+| [HU08](./HU08.md) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Juan Pablo Hidalgo | |
+
+
