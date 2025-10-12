@@ -4,7 +4,7 @@ El listado de tareas y el diseño de la interfaz esta en el detalle de cada Hist
 
 | Id | Nombre | Resumen | Persona Asignada | Puntos HU |
 |----|--------|---------|------------------|--------|
-| [HU01](./HU01.md) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Nicolas Javier Jaramillo Cely | |
+| [HU01](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/HU01:-Consultar-cat%C3%A1logo-de-%C3%A1lbumes) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Nicolas Javier Jaramillo Cely | |
 | [HU02](./HU02.md) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | Nicolas Javier Jaramillo Cely | |
 | [HU03](./HU03.md) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | Juan Camilo Hernández Saavedra | |
 | [HU04](./HU04.md) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él | Juan Camilo Hernández Saavedra | |
