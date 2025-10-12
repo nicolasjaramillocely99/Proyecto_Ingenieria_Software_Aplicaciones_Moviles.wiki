@@ -5,3 +5,5 @@
 ## [Sprint 2]()
 
 ## [Sprint 3]()
+
+## [Acuerdos de grupo]()
