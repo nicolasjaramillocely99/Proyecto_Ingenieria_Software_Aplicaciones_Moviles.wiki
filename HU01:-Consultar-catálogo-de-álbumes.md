@@ -1,5 +1,3 @@
-# Historias de Usuario - Aplicación de Álbumes Musicales
-
 ## HU01: Consultar catálogo de álbumes
 
 ### Descripción
