@@ -1,5 +1,3 @@
-## HU01: Consultar catálogo de álbumes
-
 ### Descripción
 **Como** usuario visitante  
 **Quiero** navegar el catálogo de álbumes  
