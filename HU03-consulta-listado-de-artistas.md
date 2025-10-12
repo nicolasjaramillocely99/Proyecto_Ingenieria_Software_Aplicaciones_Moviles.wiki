@@ -29,7 +29,7 @@ Alta
 
 | Código | Descripción de la Tarea | Estimación |
 |--------|------------------------|------------|
-| T03-01 | Definir el modelo de datos `Artista` (Clase con propiedades: id, nombre, fecha de nacimiento, fotoUrl) | 0h 30m |
+| T03-01 | Definir el modelo de datos `Artista` (Clase con propiedades: id, nombre, fecha de nacimiento, fotoUrl, nacionalidad y biografía) | 0h 30m |
 | T03-02 | Crear el módulo para la funcionalidad de artistas| 0h 30m |
 | T03-03 | Crear la tabla en el repositorio `ArtistRepository` con datos de prueba iniciales | 0h 30m |
 | T03-04 | Diseñar el layout principal de la lista de artistas | 1h 00m |
