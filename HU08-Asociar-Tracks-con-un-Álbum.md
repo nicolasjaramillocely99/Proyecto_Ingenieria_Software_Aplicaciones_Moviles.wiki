@@ -4,7 +4,7 @@
 **Para** completar la información del álbum con su listado de canciones
 
 ### Persona Asignada
-Juan Camilo Hernández Saavedra
+Juan Pablo Hidalgo Garcia
 
 ### Prioridad
 Alta
