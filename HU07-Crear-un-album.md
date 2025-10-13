@@ -6,7 +6,7 @@
 **Para** mantener actualizada la información musical del artista y registrar nuevas adquisiciones
 
 ### Persona Asignada
-Juan Camilo Hernández Saavedra
+Juan Pablo Hidalgo Garcia
 
 ### Prioridad
 Alta
