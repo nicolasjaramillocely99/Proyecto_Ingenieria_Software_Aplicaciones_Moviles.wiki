@@ -1,5 +1,3 @@
-# HU08 - Asociar Tracks con un Álbum
-
 ### Descripción
 **Como** coleccionista  
 **Quiero** asociar tracks a un álbum existente  
