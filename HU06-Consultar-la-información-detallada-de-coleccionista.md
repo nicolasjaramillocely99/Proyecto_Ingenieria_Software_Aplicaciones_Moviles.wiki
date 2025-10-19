@@ -48,3 +48,6 @@ Alta
 | T06-14 | Animaciones sutiles (aparición del header, transición al tocar álbum) | 0h 30m |
 
 **Tiempo total estimado:** 10h 45m
+
+## Diseño de interfaz
+<img width="520" height="1326" alt="image" src="https://github.com/user-attachments/assets/0dbf56f0-8501-4329-a5d0-637c44e918cd" />
