@@ -46,3 +46,7 @@ Alta
 | T05-13 | Aplicar animaciones al hacer clic y transiciones entre pantallas | 0h 30m |
 
 **Tiempo total estimado:** 9h 50m
+
+## Diseño de interfaz
+
+<img width="667" height="1391" alt="image" src="https://github.com/user-attachments/assets/7ab58e1d-4e6e-4cb6-865c-9514b8b2269b" />
