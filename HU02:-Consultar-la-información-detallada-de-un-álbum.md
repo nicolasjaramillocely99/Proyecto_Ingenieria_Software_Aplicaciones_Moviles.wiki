@@ -38,20 +38,20 @@ Alta
 | T02-04 | Diseñar el header del álbum para portada y texto para información | 0h 45m |
 | T02-05 | Diseñar el layout principal | 1h 30m |
 | T02-06 | Crear el modelo de la vista para detalle del álbum, lista de canciones y función de selección | 1h 00m |
-| T02-09 | Implementar carga de datos observando la carga de datos en el modelo y actualizando UI con información del álbum | 0h 45m |
-| T02-10 | Implementar funcionalidad de selección de canciones manejando clics y actualizando estado visual| 0h 45m |
-| T02-11 | Configurar navegación de retroceso a vista de listar álbumes | 0h 15m |
-| T02-12 | Actualizar el componente de navegacion con transiciones | 0h 30m |
-| T02-13 | Implementar paso de datos desde HU01 enviando albumId y validando recepción en detalle de album| 0h 30m |
-| T02-14 | Implementar estados de carga y manejo de errores en la UI | 0h 45m |
-| T02-15 | Crear selector para estados de canciones (normal y seleccionado con fondo morado) | 0h 30m |
-| T02-16 | Realizar pruebas unitarias de la vista del modelo para carga de datos y selección de canciones | 1h 00m |
-| T02-17 | Realizar pruebas de UI (scroll completo, selección de canciones, navegación) y verificar criterios de aceptación | 1h 00m |
-| T02-18 | Optimizar rendimiento del scroll verificando renderizado fluido con múltiples canciones | 0h 30m |
-| T02-19 | Aplicar animaciones y transiciones al seleccionar canciones y al entrar/salir de la pantalla | 0h 45m |
-| T02-20 | Implementar funcionalidad del botón "+" para agregar canciones (diálogo o acción correspondiente) | 1h 00m |
+| T02-07 | Implementar carga de datos observando la carga de datos en el modelo y actualizando UI con información del álbum | 0h 45m |
+| T02-08 | Implementar funcionalidad de selección de canciones manejando clics y actualizando estado visual| 0h 45m |
+| T02-09 | Configurar navegación de retroceso a vista de listar álbumes | 0h 15m |
+| T02-10 | Actualizar el componente de navegacion con transiciones | 0h 30m |
+| T02-11 | Implementar paso de datos desde HU01 enviando albumId y validando recepción en detalle de album| 0h 30m |
+| T02-12 | Implementar estados de carga y manejo de errores en la UI | 0h 45m |
+| T02-13 | Crear selector para estados de canciones (normal y seleccionado con fondo morado) | 0h 30m |
+| T02-14 | Realizar pruebas unitarias de la vista del modelo para carga de datos y selección de canciones | 1h 00m |
+| T02-15 | Realizar pruebas de UI (scroll completo, selección de canciones, navegación) y verificar criterios de aceptación | 1h 00m |
+| T02-16 | Optimizar rendimiento del scroll verificando renderizado fluido con múltiples canciones | 0h 30m |
+| T02-17 | Aplicar animaciones y transiciones al seleccionar canciones y al entrar/salir de la pantalla | 0h 45m |
+| T02-18 | Implementar funcionalidad del botón "+" para agregar canciones (diálogo o acción correspondiente) | 1h 00m |
 
-**Tiempo total estimado:** 15h 30m
+**Tiempo total estimado:** 12h 50m
 
 ## Diseño de la interfaz
 
