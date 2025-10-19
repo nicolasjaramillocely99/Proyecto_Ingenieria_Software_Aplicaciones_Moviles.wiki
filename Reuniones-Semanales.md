@@ -1,0 +1,11 @@
+## Semana 1
+Link del acta en drive:
+https://drive.google.com/file/d/1CbW2wbCVFEWl6fqzhqlCCPLF-RVOgICX/view?usp=sharing
+
+
+## Semana 2
+
+Link del video:
+https://youtu.be/nl2Cmr-ybZ8
+
+## Semana 3
