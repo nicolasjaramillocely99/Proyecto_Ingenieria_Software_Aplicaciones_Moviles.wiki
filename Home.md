@@ -8,4 +8,4 @@
 
 ## [Acuerdos de grupo](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/Acuerdos-de-grupo)
 
-## [Reuniones semanales]()
+## [Constancia Reuniones semanales](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/Reuniones-Semanales)
