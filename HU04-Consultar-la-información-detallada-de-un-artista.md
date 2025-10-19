@@ -49,4 +49,5 @@ Alta
 **Tiempo total estimado:** 09h
 
 ## Diseño de la interfaz
+<img width="543" height="1299" alt="image" src="https://github.com/user-attachments/assets/31c97ecf-e1eb-4a42-ae02-b3a8d32daecb" />
 
