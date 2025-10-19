@@ -11,6 +11,6 @@ El listado de tareas y el diseño de la interfaz esta en el detalle de cada Hist
 | [HU05](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/HU05-Consultar-listado-de-coleccionistas) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Julian Rodriguez | 5 |
 | [HU06](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/HU06-Consultar-la-información-detallada-de-coleccionista) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Julian Rodriguez | 3 |
 | [HU07](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/HU07-Crear-un-album) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | Juan Pablo Hidalgo | 8 |
-| [HU08](./HU08.md) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Juan Pablo Hidalgo | 8 |
+| [HU08](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/HU08-Asociar-Tracks-con-un-%C3%81lbum) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Juan Pablo Hidalgo | 8 |
 
 
