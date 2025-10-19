@@ -53,3 +53,5 @@ Alta
 **Tiempo total estimado:** 9h 30m
 
 ## Diseño
+
+<img width="517" height="1183" alt="image" src="https://github.com/user-attachments/assets/4305ddbb-5f2f-4858-ba75-4a7d3be2d2b2" />
