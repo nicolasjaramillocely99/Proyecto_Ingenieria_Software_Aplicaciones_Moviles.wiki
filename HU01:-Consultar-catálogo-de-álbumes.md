@@ -44,7 +44,7 @@ Alta
 | T01-12 | Optimizar rendimiento | 0h 45m |
 | T01-13 | Aplicar animaciones al hacer clic en álbumes y transiciones entre pantallas | 0h 30m |
 
-**Tiempo total estimado:** 11h 40m
+**Tiempo total estimado:** 8h 35m
 
 ## Diseño de la interfaz 
 
