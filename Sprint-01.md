@@ -5,5 +5,8 @@ La estrategia de pruebas de la versión 1.0 de la app vinilos con sus diagramas 
 
 (link)
 
+Para el detalle y la composición de cada prueba se puede consultar el readme de pruebas que se encuentra en este enlace:
+https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/blob/main/app/src/test/README_TESTS.md
+
 
 ## Reportes de la ejecución de pruebas
