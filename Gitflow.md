@@ -1,5 +1,4 @@
-# GitFlow - Proyecto Recetario
-
+# GitFlow - Proyecto Vinilos app
 
 ## Ramas
 ---
