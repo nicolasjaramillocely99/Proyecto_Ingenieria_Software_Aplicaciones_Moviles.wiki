@@ -21,7 +21,7 @@
 
 ## 2. Mecánica de trabajo
 
-El equipo se reunirá de manera virtual por Slack cada jueves o viernes a las 8:00 PM, con una duración estimada de entre 30 y 40 minutos, dependiendo de los temas a tratar. Durante estas reuniones se revisarán los avances de las tareas, los bloqueadores identificados y los próximos pasos a seguir.
+El equipo se reunirá de manera virtual por Slack cada lunes a las 8:00 PM, con una duración estimada de entre 30 y 40 minutos, dependiendo de los temas a tratar. Durante estas reuniones se revisarán los avances de las tareas, los bloqueadores identificados y los próximos pasos a seguir.
 
 Para la gestión y seguimiento de tareas, utilizaremos un tablero Kanban en GitHub Projects, donde cada actividad estará registrada con su responsable, prioridad y fecha estimada de entrega. Este tablero servirá para visualizar el progreso del trabajo (en columnas como Por hacer, En progreso y Completado), asignar tareas y mantener transparencia sobre el estado del proyecto.
 
