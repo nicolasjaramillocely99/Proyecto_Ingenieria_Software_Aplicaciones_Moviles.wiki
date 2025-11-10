@@ -21,3 +21,8 @@ Para el detalle y la composición de cada prueba se puede consultar el readme de
 ## Pruebas de unidad
 <img width="3153" height="1471" alt="image" src="https://github.com/user-attachments/assets/765385dd-d531-4e84-92ce-daead212bb74" />
 
+
+## Retrospectiva
+La retrospectiva del sprint 01 se encuentra en el siguiente link de drive:
+https://drive.google.com/file/d/1kvJr5DhobFrb1TFTEWtFYGpSBTBQ8Lo1/view?usp=sharing
+
