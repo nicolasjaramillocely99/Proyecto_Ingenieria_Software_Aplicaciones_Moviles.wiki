@@ -1,0 +1,28 @@
+En el sprint 01 se desarrollaron las Historias de usuario 02, 04 y 05
+
+## Estrategia de pruebas
+La estrategia de pruebas de la versión 1.0 de la app vinilos con sus diagramas de arquitectura se encuentran en el siguiente documento:
+
+[Estrategia de Pruebas y diagramas de arquitectura]()
+
+Para el detalle y la composición de cada prueba se puede consultar el readme de pruebas que se encuentra en este enlace:
+[Readme de pruebas]()
+
+## Refactorizacion y microoptimizaciones
+
+
+
+
+
+## Reportes de la ejecución de pruebas
+
+## Pruebas E2E
+
+
+
+
+## Pruebas de unidad
+
+
+
+
