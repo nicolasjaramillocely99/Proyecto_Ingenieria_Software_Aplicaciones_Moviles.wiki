@@ -2,7 +2,7 @@
 
 ## [Sprint 1](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/Sprint-01)
 
-## [Sprint 2]()
+## [Sprint 2](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/Sprint-02)
 
 ## [Sprint 3]()
 
