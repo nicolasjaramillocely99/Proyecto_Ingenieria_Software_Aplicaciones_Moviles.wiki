@@ -10,6 +10,8 @@ Para el detalle y la composición de cada prueba se puede consultar el readme de
 
 ## Refactorizacion y microoptimizaciones
 
+[Documentacion Microoptimizaciones](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/Microoptimizaciones)
+
 
 
 
