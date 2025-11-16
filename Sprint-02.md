@@ -6,7 +6,7 @@ La estrategia de pruebas de la versión 1.0 de la app vinilos con sus diagramas 
 [Estrategia de Pruebas y diagramas de arquitectura]()
 
 Para el detalle y la composición de cada prueba se puede consultar el readme de pruebas que se encuentra en este enlace:
-[Readme de pruebas]()
+[Readme de pruebas](app/src/test/README_TESTS.md)
 
 ## Refactorizacion y microoptimizaciones
 
