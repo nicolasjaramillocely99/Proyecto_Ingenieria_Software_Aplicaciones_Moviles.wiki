@@ -46,4 +46,8 @@ Se realizó el perfilamiento de la aplicación mediante la herramienta profiler 
 ## Memory:
 <img width="1171" height="342" alt="image" src="https://github.com/user-attachments/assets/731cf277-014c-44ee-8128-830d2b073c12" />
 
-
+# Conclusiones:
+* No se encontraron bugs, errores o problemas en el aplicativo, esto gracias a que se siguieron buenas prácticas en el desarrollo de la aplicación.
+* No se evidencia un uso excesivo ni de memoria ni de CPU en ninguno de los perfilamientos realizados.
+* En los dispositivos físicos se encuentra un mayor uso de memoria, principalmente en el renderizado de los gráficos.
+* También se encuentra un cambio de uso de memoria mínimo en cada transición entre pantallas, y una posterior recuperación de esta.
