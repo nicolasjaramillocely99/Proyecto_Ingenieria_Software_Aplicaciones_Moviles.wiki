@@ -24,6 +24,7 @@ Se realizó un perfilamiento de consumo de memoria y uso de CPU en 3 dispositivo
 ## Reportes de la ejecución de pruebas
 
 ### Pruebas E2E
+<img width="820" height="519" alt="image" src="https://github.com/user-attachments/assets/01c7cd30-cfcb-469c-a88c-59ff5fddb938" />
 
 
 ### Pruebas de unidad
