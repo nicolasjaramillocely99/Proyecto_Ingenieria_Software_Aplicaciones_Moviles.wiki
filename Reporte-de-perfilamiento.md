@@ -27,9 +27,7 @@ Se realizó el perfilamiento de la aplicación mediante la herramienta profiler 
 # Samsung Galaxy S25 Ultra:
 ## CPU:
 <img width="1098" height="166" alt="image" src="https://github.com/user-attachments/assets/316609ec-47b1-44ae-8388-4a3f8496a4f3" />
-
 ## Threads:
 <img width="1101" height="145" alt="image" src="https://github.com/user-attachments/assets/8fe6f13a-83ec-4345-9916-beeef5256627" />
-
 ## Memory:
 <img width="1090" height="320" alt="image" src="https://github.com/user-attachments/assets/889e8b9f-c8c4-4e90-b0f3-1b085b856471" />
