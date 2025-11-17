@@ -30,6 +30,7 @@ Se realizó un perfilamiento de consumo de memoria y uso de CPU en 3 dispositivo
 
 ## Pruebas de unidad
 
+<img width="1160" height="514" alt="image" src="https://github.com/user-attachments/assets/93144b85-e84b-4969-be5e-d7857ba83c57" />
 
 
 
