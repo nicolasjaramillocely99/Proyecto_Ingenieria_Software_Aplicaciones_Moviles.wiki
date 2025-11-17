@@ -1,11 +1,11 @@
 Se realizó el perfilamiento de la aplicación mediante la herramienta profiler de Android Studio, con el fin de conocer el consumo de memoria, uso de CPU y manejo de Threads de la aplicación.
 
-# Dispositivos utilizados:
+## Dispositivos utilizados:
 
-* API 36, Android 16.0 "Baklava", Simulador Medium Phone
-* Android 16.0, Samsung Galaxy s25 Ultra
+* Android 16.0, API 36,  Simulador Medium Phone
+* Android 16.0, API 36, Samsung Galaxy s25 Ultra
 * 
-# Pasos a seguir en el perfilamiento:
+## Pasos a seguir en el perfilamiento:
 
 * Inicio en la pantalla de álbumes
 * Se realiza Click en el botón de crear álbum
@@ -15,11 +15,21 @@ Se realizó el perfilamiento de la aplicación mediante la herramienta profiler 
 * Se da click en la pantalla de coleccionistas
 
 
-Android 16.0 simulación:
+# Android 16.0 simulación:
 
-CPU:
+## CPU:
 <img width="1098" height="187" alt="image" src="https://github.com/user-attachments/assets/434a7191-1adb-4c8a-95fc-d2e42c6acccc" />
-Threads:
+## Threads:
 <img width="1094" height="161" alt="image" src="https://github.com/user-attachments/assets/818b3325-e0ba-4c91-aba0-fcdbd627364d" />
-Memory:
+## Memory:
 <img width="1113" height="339" alt="image" src="https://github.com/user-attachments/assets/160e2d04-5e08-47a4-a017-9911cfb719ab" />
+
+# Samsung Galaxy S25 Ultra:
+## CPU:
+<img width="1098" height="166" alt="image" src="https://github.com/user-attachments/assets/316609ec-47b1-44ae-8388-4a3f8496a4f3" />
+
+## Threads:
+<img width="1101" height="145" alt="image" src="https://github.com/user-attachments/assets/8fe6f13a-83ec-4345-9916-beeef5256627" />
+
+## Memory:
+<img width="1090" height="320" alt="image" src="https://github.com/user-attachments/assets/889e8b9f-c8c4-4e90-b0f3-1b085b856471" />
