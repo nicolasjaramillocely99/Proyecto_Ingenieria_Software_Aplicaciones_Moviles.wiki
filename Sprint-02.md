@@ -17,6 +17,9 @@ Para el detalle y la composición de cada prueba se puede consultar el readme de
 Se hizo un analisis de la velocidad del equipo en la siguiene pestaña:
 [Estimacion de velocidad](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/Estimacion-de-velocidad)
 
+## Reportes perfilamiento de la App
+Se realizó un perfilamiento de consumo de memoria y uso de CPU en 3 dispositivos Android diferentes:
+[Perfilamiento]()
 
 ## Reportes de la ejecución de pruebas
 
