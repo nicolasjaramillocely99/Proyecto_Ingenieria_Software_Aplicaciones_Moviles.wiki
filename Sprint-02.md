@@ -13,7 +13,9 @@ Para el detalle y la composición de cada prueba se puede consultar el readme de
 [Documentacion Microoptimizaciones](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/Microoptimizaciones)
 
 
-
+## Estimacion de velocidad
+Se hizo un analisis de la velocidad del equipo en la siguiene pestaña:
+[Analisis de velocidad]()
 
 
 ## Reportes de la ejecución de pruebas
