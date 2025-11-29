@@ -23,7 +23,7 @@ Se realizó un perfilamiento de consumo de memoria y uso de CPU en 3 dispositivo
 
 ## Reportes de accesibilidad de la App
 Se realizó una prueba de accesibilidad en todas las pantallas desarrolladas para la aplicación:
-[Accesibilidad]()
+[Accesibilidad](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/Revisi%C3%B3n-de-accesibilidad)
 
 ## Reportes de la ejecución de pruebas
 
