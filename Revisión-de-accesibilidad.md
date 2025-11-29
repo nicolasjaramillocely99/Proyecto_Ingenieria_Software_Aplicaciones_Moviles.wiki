@@ -83,6 +83,21 @@ La relación de contraste del texto del elemento es 2.34. Esta cifra se basa en 
 Hay varios elementos con la misma descripción.
 El texto hablado de este elemento en el que no se puede hacer clic: "Coleccionistas" es idéntico al de otros 1 elementos.
 
+## Test de accesibilidad (TalkBack)
+Se realizó una prueba de accesibilidad de forma manual, mediante la herramienta de accesibilidad "TalkBack", la cuál permite una navegación lineal y exploración táctil. A continuación se presentan los hallazgos:
+
+* Los comentarios por voz de muchos de los elementos no describen de manera adecuada algunos elementos, ya que no posee una descripción completa. Se recomienda mejorar estas descripciones para que sean mas detalladas.
+* Los flujos de trabajo se pueden completar satisfactoriamente y es posible llegar a todos los elementos deslizando el dedo.
+
+## Analizador de código estático LINT
+Se realizó una prueba mediante el analizador de código estático incorporado en Android Studio. Las incidencias de accesibilidad encontradas fueron las siguientes:
+
+<img width="693" height="343" alt="image" src="https://github.com/user-attachments/assets/3ccfd149-5c75-4bdd-ad3f-a42c933cc35e" />
+
+No se encontró la pestaña "Android Lint: Accessibility", por lo que no se presentaron incidencias de accesibilidad en código.
+
 ## Mejoras a realizar:
 * El principal problema encontrado esta relacionado con la repetición de texto en las descripciones. Se recomienda mejorar el texto descriptivo para diferenciar campos que tengan el mismo texto para mostrar.
+* Con la herramienta de exploración táctil se encontró que se puede mejorar la descripción de muchos elementos, para que represente de forma más completa cada elemento en pantalla.
 * Se presentó una alerta por contraste de texto en una de las pantallas. Se recomienda cambiar el color de estos campos para que presenten un mayor contraste.
+
