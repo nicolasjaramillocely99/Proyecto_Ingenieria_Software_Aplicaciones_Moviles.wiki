@@ -82,3 +82,7 @@ La relación de contraste del texto del elemento es 2.34. Esta cifra se basa en 
 * **Descripciones de elementos [45,119][563,221]**
 Hay varios elementos con la misma descripción.
 El texto hablado de este elemento en el que no se puede hacer clic: "Coleccionistas" es idéntico al de otros 1 elementos.
+
+## Mejoras a realizar:
+* El principal problema encontrado esta relacionado con la repetición de texto en las descripciones. Se recomienda mejorar el texto descriptivo para diferenciar campos que tengan el mismo texto para mostrar.
+* Se presentó una alerta por contraste de texto en una de las pantallas. Se recomienda cambiar el color de estos campos para que presenten un mayor contraste.
