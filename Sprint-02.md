@@ -21,6 +21,10 @@ Se hizo un analisis de la velocidad del equipo en la siguiene pestaña:
 Se realizó un perfilamiento de consumo de memoria y uso de CPU en 3 dispositivos Android diferentes:
 [Perfilamiento](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/Reporte-de-perfilamiento)
 
+## Retrospectiva sprint 02:
+La retrospectiva del sprint 02 se puede consultar en el siguiente enlace:
+[Retrospectiva sprint 02](https://drive.google.com/file/d/1s8LJvNOWEPWn0K6Por-YyJz6JsIXVzxh/view?usp=sharing)
+
 ## Reportes de la ejecución de pruebas
 
 ### Pruebas E2E
