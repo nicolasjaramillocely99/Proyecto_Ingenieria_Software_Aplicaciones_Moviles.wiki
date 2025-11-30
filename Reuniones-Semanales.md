@@ -30,6 +30,6 @@ https://drive.google.com/file/d/1aO7xhC7-i0Ew-4lwK2UzEcBHDtVeS4S1/view?usp=shari
 
 ## Semana 8
 Link del acta en drive: 
-https://drive.google.com/file/d/1mSh9vyE_dnIJTj7S7x6YWo-BNc91ynwh/view?usp=sharing
+https://drive.google.com/file/d/113A7hVuwVQux49-8hf7iU-6rbl_sflsg/view?usp=sharing
 
 
