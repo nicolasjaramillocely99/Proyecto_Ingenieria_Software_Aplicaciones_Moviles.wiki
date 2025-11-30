@@ -218,9 +218,6 @@ Mantenibilidad | Difícil | Alta | ✅ Componentes aislados
 <li><strong>Declarative UI:</strong> El código describe la UI en términos de "qué es", delegando los detalles de implementación a sub-componentes.</li>
 </ul>
 
-# Commit realizado
-git commit -m "Refactor: Reduce Cognitive Complexity in AddTrackScreen (SonarQube)"
-</code></pre>
 <h2>📚 Conclusión</h2>
 <p>La refactorización transformó una pantalla compleja y repetitiva en un conjunto de componentes limpios y modulares. Esto no solo satisface las métricas de calidad de código, sino que facilita enormemente futuras expansiones o modificaciones de la interfaz de usuario.</p>
 <p><strong>Tipo de refactorización:</strong> UI Component Extraction</p>
