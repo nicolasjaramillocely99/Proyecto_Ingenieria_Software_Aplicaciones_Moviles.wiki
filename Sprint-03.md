@@ -32,8 +32,12 @@ La retrospectiva final del proyecto se puede consultar en el siguiente enlace de
 ## Reportes de la ejecución de pruebas
 
 ### Pruebas E2E
-
+<img width="2916" height="1492" alt="image" src="https://github.com/user-attachments/assets/6877fbdc-de44-48fa-abff-cc78ab326f34" />
+<img width="3806" height="1782" alt="image" src="https://github.com/user-attachments/assets/f1885a40-0789-4bf3-aa98-74efc5223abf" />
 
 
 ### Pruebas de unidad
+<img width="3473" height="1346" alt="image" src="https://github.com/user-attachments/assets/099b8a0f-44cd-4b34-9d62-40c77fa4d7ec" />
+<img width="3456" height="1711" alt="image" src="https://github.com/user-attachments/assets/e7d2fd3f-a9e5-4d39-a68b-ecdb450b29b1" />
+
 
