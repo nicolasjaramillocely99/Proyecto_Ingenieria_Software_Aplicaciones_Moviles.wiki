@@ -93,18 +93,7 @@ Funcionalidad | ✅ | ✅ | ✅ Sin cambios
 <li><strong>Clean Code:</strong> "El código debe ser fácil de leer por humanos". La sintaxis de acceso indexado es universalmente entendida como "obtener valor por clave".</li>
 <li><strong>Idiomatic Programming:</strong> Escribir código aprovechando las características específicas del lenguaje, no traduciendo literalmente de otros lenguajes.</li>
 </ul>
-<h2>✅ Verificación</h2>
-<pre><code class="language-bash"># Compilación exitosa
-./gradlew assembleDebug
-# ✅ BUILD SUCCESSFUL
 
-# Funcionalidad
-# La navegación entre pantallas y el paso de argumentos (albumId) funciona correctamente.
-# La API de coleccionistas sigue respondiendo (Retrofit soporta fun interfaces).
-
-# Commit realizado
-git commit -m "Refactor: Fix SonarQube issues (indexed accessors, functional interface)"
-</code></pre>
 <h2>📚 Conclusión</h2>
 <p>Esta serie de microoptimizaciones, aunque pequeñas en líneas de código, elevan la calidad profesional del proyecto al adherirse estrictamente a las guías de estilo de Kotlin y eliminar deuda técnica reportada por herramientas de análisis estático.</p>
 <p><strong>Tipo de refactorización:</strong> Syntax Cleanup &amp; Semantic Modernization</p>
