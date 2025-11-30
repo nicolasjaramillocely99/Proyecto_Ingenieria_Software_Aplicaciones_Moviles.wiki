@@ -19,7 +19,7 @@ Se hizo un análisis de la velocidad del equipo en la siguiente pestaña:
 
 ## Reportes perfilamiento de la App
 Se realizó un perfilamiento de consumo de memoria y uso de CPU en 3 dispositivos Android diferentes:
-[Perfilamiento]()
+[Perfilamiento](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/Reporte-de-perfilamiento-Final)
 
 ## Reportes de accesibilidad de la App
 Se realizó una prueba de accesibilidad en todas las pantallas desarrolladas para la aplicación:
