@@ -25,6 +25,10 @@ Se realizó un perfilamiento de consumo de memoria y uso de CPU en 3 dispositivo
 Se realizó una prueba de accesibilidad en todas las pantallas desarrolladas para la aplicación:
 [Accesibilidad](https://github.com/nicolasjaramillocely99/Proyecto_Ingenieria_Software_Aplicaciones_Moviles/wiki/Revisi%C3%B3n-de-accesibilidad)
 
+## Retrospectiva final:
+La retrospectiva final del proyecto se puede consultar en el siguiente enlace de google drive:
+[Retrospectiva final](https://drive.google.com/file/d/157hYTZtRA5vcc-ZviFynwTnc9rdoBo7U/view?usp=sharing)
+
 ## Reportes de la ejecución de pruebas
 
 ### Pruebas E2E
