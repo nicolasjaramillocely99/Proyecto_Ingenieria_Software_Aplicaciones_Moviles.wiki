@@ -23,3 +23,13 @@ https://drive.google.com/file/d/1vsuq59ozBUUwnIIZZ09eMtrgmrofLsru/view?usp=shari
 ## Semana 6
 Link del acta en drive: 
 https://drive.google.com/file/d/1WLLEptHpI6sj1RYDV-rL-x71sSLAlQ9P/view?usp=sharing
+
+## Semana 7
+Link del acta en drive: 
+https://drive.google.com/file/d/1aO7xhC7-i0Ew-4lwK2UzEcBHDtVeS4S1/view?usp=sharing
+
+## Semana 8
+Link del acta en drive: 
+https://drive.google.com/file/d/1mSh9vyE_dnIJTj7S7x6YWo-BNc91ynwh/view?usp=sharing
+
+
